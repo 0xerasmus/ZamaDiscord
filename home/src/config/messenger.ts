@@ -1,5 +1,5 @@
 // Auto-generated from deployments. Do not edit manually.
-export const CONTRACT_ADDRESS = '0x5c95140b5E2C1e5A047a1fF915095b1028A80fF4' as const;
+export const CONTRACT_ADDRESS = '0xa220D5ACa5A9dd668787f563c10a4A0eCd417deA' as const;
 export const CONTRACT_ABI = [
   {
     "anonymous": false,

@@ -312,7 +312,7 @@ export function MessengerApp() {
               </svg>
             </div>
             <div>
-              <h1 className="app-title">ZamaDiscord</h1>
+              <h1 className="app-title">ZaDiscord</h1>
               <p className="app-subtitle">Private Messaging on Ethereum</p>
             </div>
           </div>

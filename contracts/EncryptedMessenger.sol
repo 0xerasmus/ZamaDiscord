@@ -2,11 +2,11 @@
 pragma solidity ^0.8.24;
 
 import {FHE, eaddress, externalEaddress} from "@fhevm/solidity/lib/FHE.sol";
-import {SepoliaConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
+import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 
 /// @title EncryptedMessenger
 /// @notice Store and deliver messages where content is off-chain encrypted and an address is Zama-encrypted on-chain
-contract EncryptedMessenger is SepoliaConfig {
+contract EncryptedMessenger is ZamaEthereumConfig {
     struct Message {
         address sender;
         uint256 timestamp;

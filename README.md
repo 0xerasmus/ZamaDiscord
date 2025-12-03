@@ -33,7 +33,7 @@ A fully decentralized, privacy-first messaging application built on Ethereum usi
 
 ## Overview
 
-ZamaDiscord is a revolutionary decentralized messaging platform that combines the transparency and immutability of blockchain technology with the privacy guarantees of Fully Homomorphic Encryption (FHE). Unlike traditional messaging apps where your data is controlled by centralized entities, ZamaDiscord gives users complete ownership and control over their communications while ensuring messages remain private even when stored on a public blockchain.
+ZDiscord is a revolutionary decentralized messaging platform that combines the transparency and immutability of blockchain technology with the privacy guarantees of Fully Homomorphic Encryption (FHE). Unlike traditional messaging apps where your data is controlled by centralized entities, ZamaDiscord gives users complete ownership and control over their communications while ensuring messages remain private even when stored on a public blockchain.
 
 The project leverages **Zama's FHEVM (Fully Homomorphic Encryption Virtual Machine)** to enable computations on encrypted data without ever decrypting it, creating a messaging system where:
 - Messages are encrypted end-to-end
